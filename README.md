@@ -15,8 +15,6 @@ _Analyzing vendor efficiency and profitability to support strategic purchasing a
 - <a href="#exploratory-data-analysis-eda">Exploratory Data Analysis (EDA)</a>
 - <a href="#research-questions--key-findings">Research Questions & Key Findings</a>
 - <a href="#dashboard">Dashboard</a>
-- <a href="#how-to-run-this-project">How to Run This Project</a>
-- <a href="#final-recommendations">Final Recommendations</a>
 - <a href="#author--contact">Author & Contact</a>
 
 ---
@@ -55,8 +53,6 @@ Effective inventory and sales management are critical in the retail sector. This
 ---
 
 <h2><a class="anchor" id="project-structure"></a>Project Structure</h2>
-
-
 
 ---
 
@@ -135,7 +131,7 @@ Power BI Dashboard shows:
 - Bulk Purchase Savings  
 - Performance Heatmaps  
 
-![Vendor Performance Dashboard](images/dashboard.png)
+![Vendor Performance Dashboard](C:\Users\MB511WS\Desktop\Vendor Analysis1\images)
 
 
 
